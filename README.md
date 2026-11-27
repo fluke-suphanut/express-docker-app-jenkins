@@ -1,5 +1,7 @@
 # express-docker-app-jenkins
 
+![Banner: a cargo ship carries three red shipping containers on mustard waves](docs/banner.png)
+
 A TypeScript Express API in a multi-stage Docker image, with a basic Jenkins pipeline that builds, pushes and deploys it.
 
 Portfolio: https://suphanut.pages.dev
